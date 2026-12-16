@@ -2,7 +2,7 @@
 Products.MeetingCPASLalouviere Changelog
 ========================================
 
-4.2.2 (unreleased)
+4.2.2 (2026-12-16)
 ------------------
 
 - Use capitalized translations for WF transitions and states.
